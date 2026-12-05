@@ -1,0 +1,7 @@
+
+confluent-kafka
+websocket-client
+python-dotenv
+streamlit
+pandas
+streamlit-autorefresh
